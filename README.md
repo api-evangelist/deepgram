@@ -72,20 +72,28 @@ Deepgram is an enterprise voice AI platform that provides speech-to-text, text-t
 
 Everything profiled for Deepgram is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/deepgram/](https://apis.io/providers/deepgram/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (20)
 
 - [Deepgram Voice Agent API](https://apis.io/apis/deepgram/voice-agent-api/) — The Deepgram Voice Agent API is an end-to-end solution that combines speech-to-text, LLM orchestration, and text-to-speech into a single real-time API. It…
 - [Deepgram Balances API](https://apis.io/apis/deepgram/deepgram-balances-api/) — Retrieve billing balance information for projects.
-- [Deepgram Invitations API](https://apis.io/apis/deepgram/deepgram-invitations-api/) — Manage project invitations.
 - [Deepgram Keys API](https://apis.io/apis/deepgram/deepgram-keys-api/) — Create, list, and manage API keys for projects.
 - [Deepgram Members API](https://apis.io/apis/deepgram/deepgram-members-api/) — Manage project team members.
 - [Deepgram Models API](https://apis.io/apis/deepgram/deepgram-models-api/) — Retrieve available model metadata.
-- [Deepgram Pre-Recorded API](https://apis.io/apis/deepgram/deepgram-pre-recorded-api/) — Transcribe pre-recorded audio files or audio from URLs.
 - [Deepgram Projects API](https://apis.io/apis/deepgram/deepgram-projects-api/) — Manage Deepgram projects and project settings.
 - [Deepgram Scopes API](https://apis.io/apis/deepgram/deepgram-scopes-api/) — Manage member scopes and permissions within projects.
-- [Deepgram Text Intelligence API](https://apis.io/apis/deepgram/deepgram-text-intelligence-api/) — Analyze text content for summarization, sentiment, topics, and intents.
-- [Deepgram Text-To-Speech API](https://apis.io/apis/deepgram/deepgram-text-to-speech-api/) — Convert text into natural-sounding speech audio.
 - [Deepgram Usage API](https://apis.io/apis/deepgram/deepgram-usage-api/) — Retrieve usage data and request logs for projects.
+- [Deepgram Audio API](https://apis.io/apis/deepgram/deepgram-audio-api/) — The audio API from Deepgram — 2 operation(s) for audio.
+- [Deepgram Breakdown API](https://apis.io/apis/deepgram/deepgram-breakdown-api/) — The breakdown API from Deepgram — 2 operation(s) for breakdown.
+- [Deepgram Configurations API](https://apis.io/apis/deepgram/deepgram-configurations-api/) — The configurations API from Deepgram — 2 operation(s) for configurations.
+- [Deepgram Distribution Credentials API](https://apis.io/apis/deepgram/deepgram-distributioncredentials-api/) — The distributionCredentials API from Deepgram — 2 operation(s) for distributioncredentials.
+- [Deepgram Fields API](https://apis.io/apis/deepgram/deepgram-fields-api/) — The fields API from Deepgram — 2 operation(s) for fields.
+- [Deepgram Invites API](https://apis.io/apis/deepgram/deepgram-invites-api/) — The invites API from Deepgram — 2 operation(s) for invites.
+- [Deepgram Media API](https://apis.io/apis/deepgram/deepgram-media-api/) — The media API from Deepgram — 1 operation(s) for media.
+- [Deepgram Purchases API](https://apis.io/apis/deepgram/deepgram-purchases-api/) — The purchases API from Deepgram — 1 operation(s) for purchases.
+- [Deepgram Requests API](https://apis.io/apis/deepgram/deepgram-requests-api/) — The requests API from Deepgram — 2 operation(s) for requests.
+- [Deepgram Text API](https://apis.io/apis/deepgram/deepgram-text-api/) — The text API from Deepgram — 1 operation(s) for text.
+- [Deepgram Tokens API](https://apis.io/apis/deepgram/deepgram-tokens-api/) — The tokens API from Deepgram — 1 operation(s) for tokens.
+- [Deepgram Variables API](https://apis.io/apis/deepgram/deepgram-variables-api/) — The variables API from Deepgram — 2 operation(s) for variables.
 
 ### Published properties
 
@@ -122,12 +130,6 @@ Individual events and webhooks the provider emits.
 - [/v1/listen](https://apis.io/channels/deepgram/v1-listen/)
 - [/v1/speak](https://apis.io/channels/deepgram/v1-speak/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/deepgram/](https://apis.io/graphqls/deepgram/deepgram-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -140,36 +142,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Deepgram Agentic Access](https://apis.io/agentic-access/deepgram/deepgram-agentic-access/)
 
-#### JSON Schema (47)
+#### JSON Schema (105)
 
 The data models the API reads and writes.
 
+- [AgentConfigurationV1](https://apis.io/schemas/deepgram/deepgram-agent-configuration-v1/)
+- [AgentThinkModelsV1Response](https://apis.io/schemas/deepgram/deepgram-agent-think-models-v1-response/)
+- [AgentVariableV1](https://apis.io/schemas/deepgram/deepgram-agent-variable-v1/)
 - [Alternative](https://apis.io/schemas/deepgram/deepgram-alternative/)
 - [AudioUrlRequest](https://apis.io/schemas/deepgram/deepgram-audiourlrequest/)
 - [Balance](https://apis.io/schemas/deepgram/deepgram-balance/)
 - [BalanceList](https://apis.io/schemas/deepgram/deepgram-balancelist/)
+- [BillingBreakdownV1Response](https://apis.io/schemas/deepgram/deepgram-billing-breakdown-v1-response/)
 - [Channel](https://apis.io/schemas/deepgram/deepgram-channel/)
+- [CreateAgentConfigurationV1Request](https://apis.io/schemas/deepgram/deepgram-create-agent-configuration-v1-request/)
+- [CreateAgentConfigurationV1Response](https://apis.io/schemas/deepgram/deepgram-create-agent-configuration-v1-response/)
+- [CreateAgentVariableV1Request](https://apis.io/schemas/deepgram/deepgram-create-agent-variable-v1-request/)
+- [CreateKeyV1Request](https://apis.io/schemas/deepgram/deepgram-create-key-v1-request/)
+- [CreateKeyV1Response](https://apis.io/schemas/deepgram/deepgram-create-key-v1-response/)
+- [CreateProjectDistributionCredentialsV1Request](https://apis.io/schemas/deepgram/deepgram-create-project-distribution-credentials-v1-request/)
+- [CreateProjectDistributionCredentialsV1Response](https://apis.io/schemas/deepgram/deepgram-create-project-distribution-credentials-v1-response/)
+- [CreateProjectInviteV1Request](https://apis.io/schemas/deepgram/deepgram-create-project-invite-v1-request/)
+- [CreateProjectInviteV1Response](https://apis.io/schemas/deepgram/deepgram-create-project-invite-v1-response/)
+- [DeleteAgentConfigurationV1Response](https://apis.io/schemas/deepgram/deepgram-delete-agent-configuration-v1-response/)
+- [DeleteAgentVariableV1Response](https://apis.io/schemas/deepgram/deepgram-delete-agent-variable-v1-response/)
+- [DeleteProjectInviteV1Response](https://apis.io/schemas/deepgram/deepgram-delete-project-invite-v1-response/)
+- [DeleteProjectKeyV1Response](https://apis.io/schemas/deepgram/deepgram-delete-project-key-v1-response/)
+- [DeleteProjectMemberV1Response](https://apis.io/schemas/deepgram/deepgram-delete-project-member-v1-response/)
+- [DeleteProjectV1Response](https://apis.io/schemas/deepgram/deepgram-delete-project-v1-response/)
 - [Error](https://apis.io/schemas/deepgram/deepgram-error/)
-- [Intent](https://apis.io/schemas/deepgram/deepgram-intent/)
-- [IntentResults](https://apis.io/schemas/deepgram/deepgram-intentresults/)
-- [IntentSegment](https://apis.io/schemas/deepgram/deepgram-intentsegment/)
-- [Invitation](https://apis.io/schemas/deepgram/deepgram-invitation/)
-- [InvitationCreate](https://apis.io/schemas/deepgram/deepgram-invitationcreate/)
-- [InvitationList](https://apis.io/schemas/deepgram/deepgram-invitationlist/)
-- [Key](https://apis.io/schemas/deepgram/deepgram-key/)
-- [KeyCreate](https://apis.io/schemas/deepgram/deepgram-keycreate/)
-- [KeyList](https://apis.io/schemas/deepgram/deepgram-keylist/)
-- [KeyWithSecret](https://apis.io/schemas/deepgram/deepgram-keywithsecret/)
-- [Member](https://apis.io/schemas/deepgram/deepgram-member/)
-- [MemberList](https://apis.io/schemas/deepgram/deepgram-memberlist/)
-- [Metadata](https://apis.io/schemas/deepgram/deepgram-metadata/)
-- [Model](https://apis.io/schemas/deepgram/deepgram-model/)
-- [ModelInfo](https://apis.io/schemas/deepgram/deepgram-modelinfo/)
-- [ModelList](https://apis.io/schemas/deepgram/deepgram-modellist/)
-- [Paragraph](https://apis.io/schemas/deepgram/deepgram-paragraph/)
-- [ParagraphGroup](https://apis.io/schemas/deepgram/deepgram-paragraphgroup/)
-- [Project](https://apis.io/schemas/deepgram/deepgram-project/)
-- …and 22 more published on APIs.io
+- …and 80 more published on APIs.io
 
 #### JSON Structure (1)
 
@@ -211,28 +213,60 @@ Postman and Open Collection request collections.
 - [Deepgram Speech-to-Text API](https://apis.io/collections/deepgram/postman-deepgram-speech-to-text/)
 - [Deepgram Text-to-Speech API](https://apis.io/collections/deepgram/postman-deepgram-text-to-speech/)
 
-#### Governance rules (5)
+#### Overlays (24)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Deepgram Audio Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-audio-api-phrasing-overlay/)
+- [Deepgram Balances Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-balances-api-phrasing-overlay/)
+- [Deepgram Breakdown Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-breakdown-api-phrasing-overlay/)
+- [Deepgram Configurations Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-configurations-api-phrasing-overlay/)
+- [Deepgram Distributioncredentials Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-distributioncredentials-api-phrasing-overlay/)
+- [Deepgram Fields Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-fields-api-phrasing-overlay/)
+- [Deepgram Invitations Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-invitations-api-phrasing-overlay/)
+- [Deepgram Invites Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-invites-api-phrasing-overlay/)
+- [Deepgram Keys Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-keys-api-phrasing-overlay/)
+- [Deepgram Media Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-media-api-phrasing-overlay/)
+- [Deepgram Members Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-members-api-phrasing-overlay/)
+- [Deepgram Models Api Certification Overlay](https://apis.io/overlays/deepgram/deepgram-models-api-certification-overlay/)
+- [Deepgram Models Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-models-api-phrasing-overlay/)
+- [Deepgram Pre Recorded Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-pre-recorded-api-phrasing-overlay/)
+- [Deepgram Projects Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-projects-api-phrasing-overlay/)
+- [Deepgram Purchases Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-purchases-api-phrasing-overlay/)
+- [Deepgram Requests Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-requests-api-phrasing-overlay/)
+- [Deepgram Scopes Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-scopes-api-phrasing-overlay/)
+- [Deepgram Text Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-text-api-phrasing-overlay/)
+- [Deepgram Text Intelligence Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-text-intelligence-api-phrasing-overlay/)
+- [Deepgram Text To Speech Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-text-to-speech-api-phrasing-overlay/)
+- [Deepgram Tokens Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-tokens-api-phrasing-overlay/)
+- [Deepgram Usage Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-usage-api-phrasing-overlay/)
+- [Deepgram Variables Api Phrasing Overlay](https://apis.io/overlays/deepgram/deepgram-variables-api-phrasing-overlay/)
+
+#### Governance rules (6)
 
 Spectral rulesets for the provider's contracts.
 
 - [Deepgram — asyncapi rules](https://apis.io/rules/deepgram/deepgram-asyncapi-spectral-rules/)
 - [Deepgram — jsonschema rules](https://apis.io/rules/deepgram/deepgram-jsonschema-spectral-rules/)
 - [Deepgram — management api rules](https://apis.io/rules/deepgram/deepgram-management-api-rules/)
+- [Deepgram API Rules](https://apis.io/rules/deepgram/deepgram-rules/)
 - [Deepgram — speech to text api rules](https://apis.io/rules/deepgram/deepgram-speech-to-text-api-rules/)
 - [Deepgram — text to speech api rules](https://apis.io/rules/deepgram/deepgram-text-to-speech-api-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Deepgram Authentication](https://apis.io/security/deepgram/deepgram-authentication/)
 - [Deepgram Domain Security](https://apis.io/security/deepgram/deepgram-domain-security/)
+- [Deepgram Vulnerability Disclosure](https://apis.io/security/deepgram/deepgram-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Deepgram Plans Pricing](https://apis.io/plans/deepgram/deepgram-plans-pricing/)
+- [Deepgram Price Estimates](https://apis.io/plans/deepgram/deepgram-price-estimates/)
 
 #### Rate limits (1)
 
@@ -252,25 +286,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://deepgram.com/)
 - [Documentation](https://developers.deepgram.com/home)
+- [Getting started](https://developers.deepgram.com/developer-tools/cli/getting-started)
+- [API reference](https://developers.deepgram.com/llms.txt)
 - [Pricing](https://deepgram.com/pricing)
+- [Sign up](https://console.deepgram.com/signup)
+- [Support](https://help.deepgram.com)
 - [Changelog](https://developers.deepgram.com/changelog)
+- [Blog](https://deepgram.com/blog)
 - [Terms of service](https://deepgram.com/tos)
 - [Privacy policy](https://deepgram.com/privacy)
+- [GitHub](https://github.com/deepgram)
+- [Status](https://status.deepgram.com)
 
 ## API Evangelist rating
 
-**Kin Score 44.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.0 |
-| Contract quality | 64.3 |
+| Contract quality | 68.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 23.7 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 29.8 |
-| Access clarity | 39.5 |
+| Access clarity | 61.7 |
 
-**Agent readiness 33.6** — agent-ready
+**Agent readiness 35.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -283,7 +324,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -295,8 +336,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — AI & Biometrics
+**Regulatory alignment 17.3** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/deepgram/](https://apis.io/providers/deepgram/).
 
